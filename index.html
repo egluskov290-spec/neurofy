@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <meta name="theme-color" content="#10091d">
+  <title>NEUROFY — AI Creator</title>
+  <script src="https://telegram.org/js/telegram-web-app.js"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="top">
+      <div class="logo">N<span>F</span></div>
+      <div><b>NEUROFY</b><small>AI-помощник создателя</small></div>
+      <span class="pill">BETA</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">ТВОЯ КОНТЕНТ-СТУДИЯ</div>
+      <h1>Создавай контент <em>быстрее.</em></h1>
+      <p>Идеи, сценарии и промпты для твоих следующих видео.</p>
+      <div class="quota">⚡ Демо-режим · генерации без регистрации</div>
+    </section>
+
+    <section class="panel">
+      <label for="topic">О чём будет контент?</label>
+      <textarea id="topic" maxlength="160" placeholder="Например: интересные факты о космосе..."></textarea>
+      <div class="types">
+        <button class="type active" data-type="idea">💡 Идеи</button>
+        <button class="type" data-type="script">🎬 Сценарий</button>
+        <button class="type" data-type="prompt">✨ Промпт</button>
+      </div>
+      <button id="generate" class="primary">Сгенерировать <span>→</span></button>
+      <div id="status" class="status">Выбери формат и введи тему.</div>
+      <div id="resultBox" class="result hidden">
+        <div class="result-head"><b>ТВОЙ РЕЗУЛЬТАТ</b><button id="copy">Копировать</button></div>
+        <p id="result"></p>
+        <small>Демо-версия: ответы создаются из встроенных шаблонов.</small>
+      </div>
+    </section>
+
+    <section class="features">
+      <div><span>01</span><b>Идеи</b><small>Темы для новых роликов</small></div>
+      <div><span>02</span><b>Сценарии</b><small>Структура видео</small></div>
+      <div><span>03</span><b>Промпты</b><small>Запросы для нейросетей</small></div>
+    </section>
+    <footer>NEUROFY · Сделано для создателей контента</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
